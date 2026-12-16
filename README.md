@@ -35,3 +35,7 @@ Componentes adaptados do Uiverse.io: fundo por **solowzrd**, cards por **0xnihil
 A fonte incluída é **Boxider Demo**. Seus termos restringem uso promocional e comercial. Antes de publicar esta landing page, obtenha uma licença que permita o uso e a inclusão da fonte na web, ou substitua-a por uma fonte com licença adequada.
 
 As imagens são ilustrativas e não representam capturas reais das interfaces dos projetos.
+
+## Revisar um card novo
+
+Depois de alterar um card em `index.html`, confira a imagem e o destino em uma tela estreita. Percorra o card com Tab, acione o link com Enter e repita com a preferência de movimento reduzido ligada para verificar se a animação não é necessária para acessar o projeto.
